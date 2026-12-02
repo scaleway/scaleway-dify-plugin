@@ -1,7 +1,7 @@
 # Scaleway Generative APIs
 
 **Author:** scaleway
-**Version:** 0.0.1
+**Version:** 1.0.0
 **Type:** model
 **Source:** https://github.com/scaleway/scaleway-dify-plugin
 
