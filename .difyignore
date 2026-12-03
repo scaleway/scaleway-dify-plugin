@@ -181,3 +181,5 @@ scripts/
 
 # Tests
 tests/
+
+.ruff_cache/
